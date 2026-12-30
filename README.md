@@ -7,7 +7,7 @@ I am an Informatics Engineering diploma student at UNS, currently learning about
 [![Email](https://img.shields.io/badge/ristymayaa@gmail.com-ff1f7a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ristymayaa@gmail.com)
 [![Instagram](https://img.shields.io/badge/@ristimayaa__-c13584?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ristimayaa_)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Risti_Maya_Fajri-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/USERNAME-LINKEDIN)
-![Profile Views](https://komarev.com/ghpvc/?username=ristymayaaa-collab&color=ff1f7a&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=ristimayaa&color=ff1f7a&style=for-the-badge)
 
 ## Core Tech Stacks
 ![Core](https://skillicons.dev/icons?i=js,python,cpp,dart)
@@ -20,6 +20,6 @@ I am an Informatics Engineering diploma student at UNS, currently learning about
 ![draw.io](https://img.shields.io/badge/draw.io-f08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 
 ## Statistics
-![Stats](https://github-stats-extended.vercel.app/api?username=ristymayaaa-collab&show_icons=true&theme=radical)
+![Stats](https://github-stats-extended.vercel.app/api?username=ristimayaa&show_icons=true&theme=radical)
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ristymayaaa-collab&layout=compact&theme=radical)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ristimayaa&layout=compact&theme=radical)
