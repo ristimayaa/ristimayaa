@@ -6,7 +6,7 @@ I am an Informatics Engineering diploma student at UNS, currently learning about
 
 [![Email](https://img.shields.io/badge/ristymayaa@gmail.com-ff1f7a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ristymayaa@gmail.com)
 [![Instagram](https://img.shields.io/badge/@ristimayaa__-c13584?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ristimayaa_)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Risti_Maya_Fajri-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/USERNAME-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Risti_Maya_Fajri-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/risti-maya-fajri-45235737a/)
 ![Profile Views](https://komarev.com/ghpvc/?username=ristimayaa&color=ff1f7a&style=for-the-badge)
 
 ## Core Tech Stacks
