@@ -1,16 +1,25 @@
-## Hi there 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0208,100:ff1f7a&height=180&section=header&text=Hi,%20I'm%20Risti%20Maya&fontColor=ffffff&fontSize=40" />
 
-<!--
-**ristimayaa/ristimayaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer
 
-Here are some ideas to get you started:
+I am an Informatics Engineering diploma student at UNS, currently learning about IoT using ESP32 and Arduino, as well as web development with Bootstrap and JavaScript. I enjoy creating projects that integrate sensors, data, and user interfaces—for instance, a smart trash bin equipped with a ThingSpeak dashboard. My goal is to build useful technological solutions that feature clean, user-friendly designs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Email](https://img.shields.io/badge/ristymayaa@gmail.com-ff1f7a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ristymayaa@gmail.com)
+[![Instagram](https://img.shields.io/badge/@ristimayaa__-c13584?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ristimayaa_)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Risti_Maya_Fajri-0a66c2?style=for-the-badge)](https://www.linkedin.com/in/USERNAME-LINKEDIN)
+![Profile Views](https://komarev.com/ghpvc/?username=ristymayaaa-collab&color=ff1f7a&style=for-the-badge)
+
+## Core Tech Stacks
+![Core](https://skillicons.dev/icons?i=js,python,cpp,dart)
+
+## Other Tech Stacks
+![Other](https://skillicons.dev/icons?i=react,vue,laravel,mysql)
+
+## Tools
+![Tools](https://skillicons.dev/icons?i=vscode,github,git,figma)
+![draw.io](https://img.shields.io/badge/draw.io-f08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+
+## Statistics
+![Stats](https://github-stats-extended.vercel.app/api?username=ristymayaaa-collab&show_icons=true&theme=radical)
+
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=ristymayaaa-collab&layout=compact&theme=radical)
