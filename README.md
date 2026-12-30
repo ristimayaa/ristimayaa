@@ -10,7 +10,7 @@ I am an Informatics Engineering diploma student at UNS, currently learning about
 ![Profile Views](https://komarev.com/ghpvc/?username=ristimayaa&color=ff1f7a&style=for-the-badge)
 
 ## Core Tech Stacks
-![Core](https://skillicons.dev/icons?i=js,python,cpp,dart)
+![Core](https://skillicons.dev/icons?i=html,css,js,php,python,c,cpp,dart)
 
 ## Other Tech Stacks
 ![Other](https://skillicons.dev/icons?i=react,vue,laravel,mysql)
