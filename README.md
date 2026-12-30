@@ -2,7 +2,7 @@
 
 ### Web Developer
 
-I am an Informatics Engineering diploma student at UNS, currently learning about IoT using ESP32 and Arduino, as well as web development with Bootstrap and JavaScript. I enjoy creating projects that integrate sensors, data, and user interfaces—for instance, a smart trash bin equipped with a ThingSpeak dashboard. My goal is to build useful technological solutions that feature clean, user-friendly designs.
+I am an Informatics Engineering diploma student at UNS, currently learning about IoT using ESP32 and Arduino, as well as web development with Bootstrap and JavaScript. I enjoy creating projects that integrate sensors, data, and user interfaces for instance, a smart trash bin equipped with a ThingSpeak dashboard. My goal is to build useful technological solutions that feature clean, user-friendly designs.
 
 [![Email](https://img.shields.io/badge/ristymayaa@gmail.com-ff1f7a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ristymayaa@gmail.com)
 [![Instagram](https://img.shields.io/badge/@ristimayaa__-c13584?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ristimayaa_)
