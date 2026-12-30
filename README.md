@@ -10,13 +10,13 @@ I am an Informatics Engineering diploma student at UNS, currently learning about
 ![Profile Views](https://komarev.com/ghpvc/?username=ristimayaa&color=ff1f7a&style=for-the-badge)
 
 ## Core Tech Stacks
-![Core](https://skillicons.dev/icons?i=html,css,js,php,python,c,cpp,dart)
+![Core](https://skillicons.dev/icons?i=html,css,js,php,python,c,cpp,dart,java,go)
 
 ## Other Tech Stacks
 ![Other](https://skillicons.dev/icons?i=react,vue,laravel,mysql)
 
 ## Tools
-![Tools](https://skillicons.dev/icons?i=vscode,github,git,figma)
+![Tools](https://skillicons.dev/icons?i=vscode,github,git,figma,unity)
 ![draw.io](https://img.shields.io/badge/draw.io-f08705?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 
 ## Statistics
